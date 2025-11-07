@@ -1,7 +1,7 @@
 # Data Pipeline Configuration
 
 data:
-  input_csv: "cleaned_bangalore_traffic_wards.csv"
+  input_csv: "Data_set.csv"
   raw_data_path: "data/raw/"
   processed_data_path: "data/processed/"
   features_path: "data/features/"
